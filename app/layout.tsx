@@ -6,9 +6,9 @@ import './globals.css'
 const geist = Geist({ subsets: ['latin'], variable: '--font-geist-sans' })
 
 export const metadata: Metadata = {
-  title: 'Belvin Benny — MSIS Student, Business Data Analytics',
+  title: 'Belvin Benny — MSIS, Business Data Analytics & AI',
   description:
-    'Belvin Benny is a Master of Science in Information Systems student at Central Michigan University, majoring in Business Data Analytics.',
+    'Belvin Benny is an MSIS candidate in Business Data Analytics with an AI and Business focus at Central Michigan University, building RAG and generative AI applications.',
   generator: 'v0.app',
   icons: {
     icon: [
