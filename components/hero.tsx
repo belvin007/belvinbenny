@@ -20,21 +20,24 @@ export function Hero() {
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-7 text-center">
         <p className="rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-medium uppercase tracking-widest">
           <span className="brand-gradient-text">
-            MSIS · Business Data Analytics
+            MSIS · Business Data Analytics · AI
           </span>
         </p>
         <h1 className="text-balance text-5xl font-semibold tracking-tight sm:text-7xl">
           {profile.name}
         </h1>
         <p className="mx-auto max-w-2xl text-balance text-2xl font-medium leading-snug text-foreground/90 sm:text-3xl">
-          Turning data into{' '}
+          Building AI-powered applications that{' '}
           <span className="brand-gradient-text">
-            smarter business decisions.
+            solve real business problems.
           </span>
         </p>
-        <p className="mx-auto max-w-xl text-pretty leading-relaxed text-muted-foreground">
-          Master of Science in Information Systems student at Central Michigan
-          University, majoring in Business Data Analytics.
+        <p className="mx-auto max-w-2xl text-pretty leading-relaxed text-muted-foreground">
+          MSIS candidate in Business Data Analytics with an AI and Business
+          focus at Central Michigan University. Hands-on with Retrieval-Augmented
+          Generation (RAG), agentic AI workflows and LLM evaluation, backed by a
+          Computer Applications degree, IT support experience, and AWS and
+          Celonis certifications.
         </p>
         <div className="flex flex-wrap justify-center gap-3 pt-2">
           <a

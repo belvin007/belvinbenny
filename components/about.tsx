@@ -9,14 +9,18 @@ const education = [
     details: [
       'Major: Business Data Analytics',
       'Minor and elective focus in AI and Business',
+      'Coursework: AI and Business (BIS 697x), Data Visualization (BIS 582), Systems Analysis & Design (BIS 636), Project Management, Database Management, Information Security',
     ],
-    tag: 'Graduating May 2027',
+    tag: 'Aug 2025 – Apr 2027',
   },
   {
-    degree: 'B.Sc in Computer Science',
-    school: 'Koshys Group of Institutions, Bangalore',
-    details: [],
-    tag: 'Completed',
+    degree: 'Bachelor of Computer Applications',
+    school: 'Bengaluru North University – KIMS',
+    details: [
+      'Specialization in Cloud Computing',
+      'Coursework: data structures, software development, networking and enterprise systems',
+    ],
+    tag: 'Aug 2020 – Aug 2024',
   },
 ]
 
@@ -51,8 +55,8 @@ export function About() {
                   {item.details.length > 0 && (
                     <ul className="flex flex-col gap-1.5 text-sm text-muted-foreground">
                       {item.details.map((d) => (
-                        <li key={d} className="flex items-center gap-2">
-                          <span className="size-1.5 rounded-full brand-gradient" aria-hidden="true" />
+                        <li key={d} className="flex items-start gap-2">
+                          <span className="mt-2 size-1.5 shrink-0 rounded-full brand-gradient" aria-hidden="true" />
                           {d}
                         </li>
                       ))}

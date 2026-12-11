@@ -3,9 +3,21 @@ import { Reveal } from '@/components/reveal'
 import { SectionHeading } from '@/components/section-heading'
 
 const certifications = [
-  { name: 'AWS Cloud Computing', issuer: 'AWS', icon: Cloud },
-  { name: 'Celonis Rising Star', issuer: 'Celonis · Technical', icon: BadgeCheck },
-  { name: 'Celonis Rising Star', issuer: 'Celonis · Business', icon: Award },
+  {
+    name: 'Celonis Process Mining — Rising Star Technical',
+    issuer: 'Celonis Academy · Dec 2025',
+    icon: BadgeCheck,
+  },
+  {
+    name: 'Celonis Process Mining — Rising Star Business',
+    issuer: 'Celonis Academy · Dec 2025',
+    icon: Award,
+  },
+  {
+    name: 'AWS Cloud Computing Level 1 — Core Services, IAM, Security & Deployment',
+    issuer: 'RAT Technologies · Dec 2021',
+    icon: Cloud,
+  },
 ]
 
 export function Certifications() {
@@ -27,7 +39,7 @@ export function Certifications() {
           {certifications.map((cert, i) => {
             const Icon = cert.icon
             return (
-              <li key={cert.issuer}>
+              <li key={cert.name}>
                 <Reveal delay={i * 120} className="h-full">
                   <article className="group flex h-full flex-col items-center gap-4 rounded-2xl border bg-card p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10">
                     <span className="flex size-16 items-center justify-center rounded-full border-2 border-primary/30 bg-primary/10 text-primary transition-all duration-300 group-hover:scale-110 group-hover:border-transparent group-hover:brand-gradient group-hover:text-white">
